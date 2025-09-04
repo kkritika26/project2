@@ -1,2 +1,2 @@
 # project2
-csci150 class assignment 
+csci150 class assignment submission
